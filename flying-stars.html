@@ -1,4 +1,4 @@
-<!-- v5: 座宮綠框、向宮藍框、中宮不標藍；父母三般卦標示；山向星數字加大；宮名五行色 -->
+<!-- v6: 金土分色（金亮金黃、土深啡）； 座宮綠框、向宮藍框、中宮不標藍；父母三般卦標示；山向星數字加大；宮名五行色 -->
 <!DOCTYPE html>
 <html lang="zh-HK">
 <head>
@@ -54,7 +54,7 @@ h2 { font-size: 16px; margin: 18px 0 8px; }
     </select>
     <span class="tag" id="curTag">天心正運</span>
   </div>
-  <div class="legend">山星（左上 · 藍）主丁 &nbsp;·&nbsp; 向星（右上 · 紅）主財 &nbsp;·&nbsp; 大字為運星<br><span style="color:#15803d;font-weight:700">座宮綠框</span> &nbsp;·&nbsp; <span style="color:#1d4ed8;font-weight:700">向宮藍框</span> &nbsp;·&nbsp; 中宮不標藍<br>宮名五行色：<span style="color:#2563eb;font-weight:700">坎水</span> · <span style="color:#dc2626;font-weight:700">離火</span> · <span style="color:#16a34a;font-weight:700">震巽木</span> · <span style="color:#d97706;font-weight:700">乾兌金</span> · <span style="color:#92400e;font-weight:700">坤艮土</span> · <span style="color:#6b7280;font-weight:700">中灰</span><br>1白水 · 2黑土 · 3碧木 · 4綠木 · 5黃土 · 6白金 · 7赤金 · 8白土 · 9紫火</div>
+  <div class="legend">山星（左上 · 藍）主丁 &nbsp;·&nbsp; 向星（右上 · 紅）主財 &nbsp;·&nbsp; 大字為運星<br><span style="color:#15803d;font-weight:700">座宮綠框</span> &nbsp;·&nbsp; <span style="color:#1d4ed8;font-weight:700">向宮藍框</span> &nbsp;·&nbsp; 中宮不標藍<br>宮名五行色：<span style="color:#2563eb;font-weight:700">坎水</span> · <span style="color:#dc2626;font-weight:700">離火</span> · <span style="color:#16a34a;font-weight:700">震巽木</span> · <span style="color:#EAB308;font-weight:700">乾兌金</span> · <span style="color:#4A2C14;font-weight:700">坤艮土</span> · <span style="color:#6b7280;font-weight:700">中灰</span><br>1白水 · 2黑土 · 3碧木 · 4綠木 · 5黃土 · 6白金 · 7赤金 · 8白土 · 9紫火</div>
 </header>
 <main>
   <h2 id="yunTitle"></h2>
@@ -71,7 +71,7 @@ h2 { font-size: 16px; margin: 18px 0 8px; }
 var FLY = ["中", "乾", "兌", "艮", "離", "坎", "坤", "震", "巽"];
 var GRID = ["巽", "離", "坤", "震", "中", "兌", "艮", "坎", "乾"]; // 南在上
 var PAL = { "坎": "北", "艮": "東北", "震": "東", "巽": "東南", "離": "南", "坤": "西南", "兌": "西", "乾": "西北", "中": "中宮" };
-var PALCOLOR = { "坎": "#2563eb", "離": "#dc2626", "震": "#16a34a", "巽": "#16a34a", "乾": "#d97706", "兌": "#d97706", "坤": "#92400e", "艮": "#92400e", "中": "#6b7280" }; // 宮名五行色：坎水藍、離火紅、震巽木綠、乾兌金橙、坤艮土啡、中灰
+var PALCOLOR = { "坎": "#2563eb", "離": "#dc2626", "震": "#16a34a", "巽": "#16a34a", "乾": "#EAB308", "兌": "#EAB308", "坤": "#4A2C14", "艮": "#4A2C14", "中": "#6b7280" }; // 宮名五行色：坎水藍、離火紅、震巽木綠、乾兌亮金黃、坤艮深啡、中灰
 var OPP = { "坎": "離", "離": "坎", "艮": "坤", "坤": "艮", "震": "兌", "兌": "震", "巽": "乾", "乾": "巽" };
 var M = [
   { n: "壬", p: "坎", d: "地", y: true }, { n: "子", p: "坎", d: "天", y: false }, { n: "癸", p: "坎", d: "人", y: false },
